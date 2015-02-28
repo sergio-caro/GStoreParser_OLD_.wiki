@@ -2,7 +2,7 @@
 ###  INSTRUCCIONES PARA EJECUCION
 =============================================
 
-1. De la web de Google, guardar la página con la lista de resultados ([play.google.com/store](play.google.com/store/search?q=terminos_de_busqueda&c=apps)). “**Guardar como…**” (para que las urls del fichero estén bien, y no sean parciales, elegir la opción “**Página web, completa**”).
+1. De la web de Google, guardar la página con la lista de resultados ([play.google.com/store](https://play.google.com/store/search?q=terminos_de_busqueda&c=apps)). “**Guardar como…**” (para que las urls del fichero estén bien, y no sean parciales, elegir la opción “**Página web, completa**”).
 
 2. Abrir el fichero “_GStoreParser.jar_”
 
